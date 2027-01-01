@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Apple AirPods Max | Symphonic Sound. Radical Design.</title>
+  <meta name="description" content="Experience the ultimate over-ear personal listening experience. Apple AirPods Max feature an Apple-designed 40mm dynamic driver, Computational Audio, Pro-level Active Noise Cancellation, and 20-hour battery life.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎧</text></svg>">
+  
+  <!-- Preconnect Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glow & Subtle Depth Geometry -->
+  <div class="ambient-glow-wrapper" aria-hidden="true">
+    <div class="ambient-glow-1"></div>
+    <div class="ambient-glow-2"></div>
+    <div class="cinematic-grid"></div>
+  </div>
+
+  <!-- Preloader -->
+  <div id="preloader" role="status" aria-live="polite">
+    <div class="preloader-brand">
+      <span class="preloader-sony">APPLE</span>
+      <h1 class="preloader-model">AirPods Max</h1>
+    </div>
+    <div class="preloader-progress-track">
+      <div id="preloader-bar" class="preloader-progress-bar"></div>
+    </div>
+    <div class="preloader-status">
+      <span id="preloader-status">CALIBRATING ACOUSTIC CHAMBERS...</span>
+      <span id="preloader-percent" style="margin-left: 8px; color: var(--sony-cyan);">0%</span>
+    </div>
+  </div>
+
+  <!-- Apple-Style Ultra-Minimal Glassmorphism Navbar -->
+  <header>
+    <nav id="apple-nav" class="apple-nav" aria-label="Product Navigation">
+      <div class="nav-left">
+        <a href="#overview" class="nav-sony-logo">APPLE</a>
+        <div class="nav-divider" aria-hidden="true"></div>
+        <span class="nav-product-title">AirPods Max</span>
+      </div>
+
+      <div class="nav-center">
+        <a href="#overview" class="nav-link active">Overview</a>
+        <a href="#technology" class="nav-link">Design</a>
+        <a href="#anc-lab" class="nav-link">Noise Control</a>
+        <a href="#specs" class="nav-link">Specs</a>
+        <a href="#colorways" class="nav-link">Finishes</a>
+        <a href="#preorder-modal" class="nav-link trigger-preorder-modal">Buy</a>
+      </div>
+
+      <div class="nav-right">
+        <!-- Interactive Web Audio Ambient Sound Toggle -->
+        <button id="audio-toggle-btn" class="audio-toggle-btn" title="Toggle Spatial Audio Atmosphere" aria-label="Toggle Sound">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <a href="#preorder-modal" class="nav-cta-btn trigger-preorder-modal">
+          <span>Experience AirPods Max</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================================
+       CORE SCROLLYTELLING INTERACTIVE CANVAS SECTION
+       ====================================================================== -->
+  <main>
+    <section id="scrolly-container" class="scrolly-container" data-section="overview" aria-label="Interactive Product Exploration">
+      <div id="overview" style="position: absolute; top: 0; left: 0; width: 1px; height: 1px;" aria-hidden="true"></div>
+      <div class="sticky-viewport">
+        
+        <!-- High-Performance Canvas for 238-Frame Photorealistic Playback -->
+        <canvas id="sequence-canvas"></canvas>
+
+        <!-- Seamless Edge Blend Vignette & Floor Reflection Integration -->
+        <div class="canvas-edge-mask" aria-hidden="true"></div>
+        <div class="canvas-floor-fade" aria-hidden="true"></div>
+
+        <!-- Interactive Hotspots Layer on Exploded Components -->
+        <div id="hotspot-layer" class="hotspot-layer" aria-label="Component Hotspots"></div>
+
+        <!-- Storytelling Text Overlays Synchronized with Image Sequence -->
+        <div class="story-overlays-container">
+
+          <!-- BEAT 1: HERO / INTRO (0 - 16% scroll) -->
+          <article id="beat-hero" class="story-beat center-align active">
+            <span class="badge-tag">HIGH-FIDELITY OVER-EAR AUDIO</span>
+            <h1 class="story-title story-title-gradient">AirPods Max</h1>
+            <p class="story-subheadline">Symphonic sound. Radical design.</p>
+            <p class="story-body">
+              Over-ear headphones, reimagined—from knit mesh canopy to anodized aluminum cups.
+            </p>
+            <div class="hero-scroll-cue" aria-hidden="true">
+              <div class="mouse-icon">
+                <div class="mouse-wheel"></div>
+              </div>
+              <span class="scroll-text">Scroll to explore architecture</span>
+            </div>
+          </article>
+
+          <!-- BEAT 2: ENGINEERING REVEAL (16 - 40% scroll) -->
+          <article id="beat-engineering" class="story-beat left-align">
+            <span class="badge-tag">ACOUSTIC ARCHITECTURE</span>
+            <h2 class="story-title">Engineered from<br>the inside out.</h2>
+            <p class="story-body">
+              Anodized aluminum cups, stainless steel frame, and acoustically engineered memory foam cushions.
+            </p>
+            <div class="tech-pill-row">
+              <span class="tech-spec-pill">Anodized Aluminum Cups</span>
+              <span class="tech-spec-pill">Stainless Steel Frame</span>
+              <span class="tech-spec-pill">Memory Foam Cushions</span>
+            </div>
+          </article>
+
+          <!-- BEAT 3: NOISE CANCELLING & MICROPHONES (40 - 65% scroll) -->
+          <article id="beat-anc" class="story-beat right-align">
+            <span class="badge-tag">NOISE CONTROL</span>
+            <h2 class="story-title">Pro-level Active<br>Noise Cancellation.</h2>
+            <div class="feature-pillars">
+              <div class="pillar-item">
+                <div class="pillar-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M3 12a9 9 0 0 1 9-9M21 12a9 9 0 0 1-9 9M7.05 7.05a7 7 0 0 1 9.9 0M16.95 16.95a7 7 0 0 1-9.9 0"/>
+                  </svg>
+                </div>
+                <div class="pillar-text">
+                  <strong>Eight microphones cancel outside noise.</strong>
+                  Eight dedicated microphones detect ambient sound and neutralize unwanted noise in real time.
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="4" width="16" height="16" rx="2"/>
+                    <rect x="9" y="9" width="6" height="6"/>
+                    <line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/>
+                    <line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/>
+                  </svg>
+                </div>
+                <div class="pillar-text">
+                  <strong>Apple Computational Audio.</strong>
+                  Each Apple H1 chip processes 9 billion operations per second for continuous Adaptive EQ.
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18V5l12-2v13"/>
+                    <circle cx="6" cy="18" r="3"/>
+                    <circle cx="18" cy="16" r="3"/>
+                  </svg>
+                </div>
+                <div class="pillar-text">
+                  <strong>Transparency mode lets the world in naturally.</strong>
+                  Press the Noise Control button to hear and interact with the world around you effortlessly.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- BEAT 4: SOUND & UPSCALING (65 - 82% scroll) -->
+          <article id="beat-driver" class="story-beat left-align">
+            <span class="badge-tag">HIGH-FIDELITY AUDIO</span>
+            <h2 class="story-title">Apple-designed<br>dynamic driver.</h2>
+            <p class="story-body">
+              Dual-neodymium ring magnet motor delivers ultra-low distortion and Personalized Spatial Audio.
+            </p>
+            <div class="tech-pill-row">
+              <span class="tech-spec-pill">40mm Dynamic Driver</span>
+              <span class="tech-spec-pill">Adaptive EQ</span>
+              <span class="tech-spec-pill">Personalized Spatial Audio</span>
+            </div>
+          </article>
+
+          <!-- BEAT 5: REASSEMBLY & FINAL CTA CLIMAX (82 - 100% scroll) -->
+          <article id="beat-reassembly" class="story-beat center-align">
+            <span class="badge-tag">EFFORTLESS APPLE MAGIC</span>
+            <h2 class="story-title story-title-gradient">Hear everything.<br>Feel nothing else.</h2>
+            <p class="story-subheadline">AirPods Max. High-fidelity audio meets effortless Apple magic.</p>
+            
+            <div class="cta-button-group">
+              <button class="btn-primary-experience trigger-preorder-modal">
+                <span>Experience AirPods Max</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+              <a href="#specs" class="btn-secondary-specs">
+                <span>See full specs</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+                </svg>
+              </a>
+            </div>
+
+            <p class="climax-microcopy">
+              Engineered with Apple H1 chips for seamless switching across iPhone, iPad, and Mac.
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Floating High-Tech Telemetry HUD (Bottom Left) -->
+        <div class="hud-telemetry" aria-label="Frame Telemetry">
+          <div class="hud-indicator-dot" aria-hidden="true"></div>
+          <span id="hud-frame-num" class="hud-frame-label">FRAME 001 / 238</span>
+          <div class="hud-state-divider" aria-hidden="true"></div>
+          <span id="hud-state-name" class="hud-state-name">FLAGSHIP HERO SILHOUETTE</span>
+        </div>
+
+        <!-- Floating Interactive Scrubber HUD (Bottom Right) -->
+        <div class="hud-scrubber-panel" aria-label="Interactive Sequence Scrubber">
+          <button id="hud-play-btn" class="hud-play-btn" title="Auto Play/Pause Tour" aria-label="Play/Pause Tour">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+          </button>
+          <div id="hud-track-container" class="hud-track-container" title="Drag to scrub sequence" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="hud-track-fill" class="hud-track-fill"></div>
+            <div id="hud-track-handle" class="hud-track-handle"></div>
+          </div>
+          <span id="hud-percent-text" class="hud-percent-text">0%</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: INTERACTIVE NOISE CANCELLING LABORATORY (WEB AUDIO SIMULATOR)
+         ====================================================================== -->
+    <section id="anc-lab" class="showcase-section">
+      <div class="section-header">
+        <p class="section-tag">Apple Computational Audio</p>
+        <h2 class="section-title">Experience Silence Before You Put Them On</h2>
+        <p class="section-desc">
+          Test Apple Computational Audio in real time. Switch between Active Noise Cancellation,
+          Transparency Mode, and Off using your own headphones or speakers.
+        </p>
+      </div>
+
+      <div class="anc-lab-card">
+        <div class="anc-controls">
+          <div>
+            <label class="env-label">Noise Control Mode</label>
+            <div class="anc-mode-selector">
+              <button class="anc-mode-btn active" data-mode="anc">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                </svg>
+                <span>Active Noise Cancellation</span>
+              </button>
+              <button class="anc-mode-btn" data-mode="ambient">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 12h20M12 2v20"/>
+                </svg>
+                <span>Transparency Mode</span>
+              </button>
+              <button class="anc-mode-btn" data-mode="off">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+                </svg>
+                <span>Off</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="environment-selector">
+            <label class="env-label">Test Soundscape Environment</label>
+            <div class="env-buttons">
+              <button class="env-btn active" data-env="airplane">Airplane Cabin</button>
+              <button class="env-btn" data-env="subway">City Subway</button>
+              <button class="env-btn" data-env="cafe">Busy Café</button>
+            </div>
+          </div>
+
+          <button id="sim-play-btn" class="btn-primary-experience" style="width: 100%; justify-content: center; padding: 14px;">
+            Listen to Active Isolation
+          </button>
+        </div>
+
+        <div class="anc-visualizer-container">
+          <canvas id="frequency-canvas" width="400" height="140"></canvas>
+          <div class="visualizer-hud">
+            <span>REAL-TIME FFT ATTENUATION</span>
+            <span id="db-meter-val" class="db-meter-val">-42 dB (Near Silence)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: APPLE-STYLE ARCHITECTURAL BENTO GRID
+         ====================================================================== -->
+    <section id="technology" class="showcase-section" style="background-color: var(--bg-secondary);">
+      <div class="section-header">
+        <p class="section-tag">Engineering Supremacy</p>
+        <h2 class="section-title">Re-engineered in Every Dimension</h2>
+        <p class="section-desc">
+          Every component has been forged with micrometric precision to set a new benchmark in personal acoustics.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Card 1 (Span 2) -->
+        <article class="bento-card span-2">
+          <div class="bento-header">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="4"/>
+                <path d="M8 8h8v8H8z"/>
+              </svg>
+            </div>
+            <div class="bento-metric">9 Billion / sec</div>
+            <h3 class="bento-title">Apple Computational Audio</h3>
+          </div>
+          <p class="bento-desc">
+            Powered by an Apple H1 chip with 10 audio cores in each cup, delivering breakthrough listening experiences with real-time Adaptive EQ and Active Noise Cancellation.
+          </p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="bento-card">
+          <div class="bento-header">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="4"/>
+              </svg>
+            </div>
+            <div class="bento-metric">40 mm</div>
+            <h3 class="bento-title">Apple Dynamic Driver</h3>
+          </div>
+          <p class="bento-desc">
+            Apple-designed dynamic driver with a dual-neodymium ring magnet motor maintains total harmonic distortion under 1% across the audible range.
+          </p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="bento-card">
+          <div class="bento-header">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2"/>
+                <path d="M16 2v5M8 2v5"/>
+              </svg>
+            </div>
+            <div class="bento-metric">20 Hours</div>
+            <h3 class="bento-title">Battery Life + USB-C</h3>
+          </div>
+          <p class="bento-desc">
+            Up to 20 hours of listening, movie playback, or talk time with Active Noise Cancellation enabled. A 5-minute USB-C charge provides around 1.5 hours of listening.
+          </p>
+        </article>
+
+        <!-- Card 4 (Span 2) -->
+        <article class="bento-card span-2">
+          <div class="bento-header">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"/>
+              </svg>
+            </div>
+            <div class="bento-metric">9 Microphones</div>
+            <h3 class="bento-title">Active Noise Cancellation & Voice Pickup</h3>
+          </div>
+          <p class="bento-desc">
+            Eight microphones for Active Noise Cancellation and three microphones for voice pickup (two shared with Active Noise Cancellation and one additional) keep calls clear in any setting.
+          </p>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="bento-card">
+          <div class="bento-header">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/>
+                <line x1="16" y1="8" x2="2" y2="22"/>
+              </svg>
+            </div>
+            <div class="bento-metric">386.2 g</div>
+            <h3 class="bento-title">Anodized Aluminum</h3>
+          </div>
+          <p class="bento-desc">
+            Precision anodized aluminum cups paired with a breathable knit mesh canopy and memory foam ear cushions distribute weight evenly.
+          </p>
+        </article>
+
+        <!-- Card 6 (Span 2) -->
+        <article class="bento-card span-2">
+          <div class="bento-header">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 17 12 22 22 17"/>
+                <polyline points="2 12 12 17 22 12"/>
+              </svg>
+            </div>
+            <div class="bento-metric">Spatial Audio</div>
+            <h3 class="bento-title">Personalized Spatial Audio</h3>
+          </div>
+          <p class="bento-desc">
+            Dynamic head tracking places sound all around you for a theater-like experience across iPhone, iPad, Mac, and Apple TV.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: COLORWAYS DESIGN STUDIO
+         ====================================================================== -->
+    <section id="colorways" class="showcase-section">
+      <div class="section-header">
+        <p class="section-tag">Industrial Finish</p>
+        <h2 class="section-title">Anodized Elegance</h2>
+        <p class="section-desc">
+          Available in five anodized aluminum finishes: Midnight, Starlight, Blue, Purple, and Orange.
+        </p>
+      </div>
+
+      <div class="colorway-container">
+        <div class="color-swatches" role="radiogroup" aria-label="Choose AirPods Max Finish">
+          <button class="color-swatch-btn active" data-color="black" data-name="Midnight" role="radio" aria-checked="true">
+            <span class="swatch-circle black"></span>
+            <span>Midnight</span>
+          </button>
+          <button class="color-swatch-btn" data-color="silver" data-name="Starlight" role="radio" aria-checked="false">
+            <span class="swatch-circle silver"></span>
+            <span>Starlight</span>
+          </button>
+          <button class="color-swatch-btn" data-color="navy" data-name="Blue" role="radio" aria-checked="false">
+            <span class="swatch-circle navy"></span>
+            <span>Blue</span>
+          </button>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--text-tertiary);">
+          Selected Finish: <strong id="active-colorway-label" style="color: #FFFFFF;">Midnight</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5: FULL TECHNICAL SPECIFICATIONS MATRIX
+         ====================================================================== -->
+    <section id="specs" class="showcase-section" style="background-color: var(--bg-secondary);">
+      <div class="section-header">
+        <p class="section-tag">Detailed Engineering Data</p>
+        <h2 class="section-title">Technical Specifications</h2>
+        <p class="section-desc">
+          Everything built into Apple AirPods Max.
+        </p>
+      </div>
+
+      <div class="specs-table-wrapper">
+        <!-- Category 1 -->
+        <div class="spec-category-row">
+          <div class="spec-cat-title">Audio Technology</div>
+          <div class="spec-cat-content">
+            <div class="spec-item">
+              <span class="spec-item-label">Driver Unit</span>
+              <span class="spec-item-value">Apple-designed 40mm dynamic driver (dual-neodymium ring magnet motor)</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Computational Audio</span>
+              <span class="spec-item-value">Apple H1 headphone chip (each cup) — 9 billion ops/sec</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Spatial Audio</span>
+              <span class="spec-item-value">Personalized Spatial Audio with dynamic head tracking</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Adaptive EQ</span>
+              <span class="spec-item-value">Yes, real-time sound tuning based on ear cushion seal</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="spec-category-row">
+          <div class="spec-cat-title">Noise Control</div>
+          <div class="spec-cat-content">
+            <div class="spec-item">
+              <span class="spec-item-label">Audio Modes</span>
+              <span class="spec-item-value">Pro-level Active Noise Cancellation &amp; Transparency mode</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Microphone Architecture</span>
+              <span class="spec-item-value">9 microphones total (8 for Active Noise Cancellation, 3 for voice pickup)</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Controls</span>
+              <span class="spec-item-value">Digital Crown &amp; Noise Control button</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="spec-category-row">
+          <div class="spec-cat-title">Connectivity</div>
+          <div class="spec-cat-content">
+            <div class="spec-item">
+              <span class="spec-item-label">Bluetooth® Version</span>
+              <span class="spec-item-value">Bluetooth 5.0 wireless technology</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Finishes</span>
+              <span class="spec-item-value">Midnight, Starlight, Blue, Purple, Orange</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Automatic Switching</span>
+              <span class="spec-item-value">Seamless switching across iPhone, iPad, Mac, and Apple TV</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 4 -->
+        <div class="spec-category-row">
+          <div class="spec-cat-title">Battery & Charging</div>
+          <div class="spec-cat-content">
+            <div class="spec-item">
+              <span class="spec-item-label">Listening Time (ANC ON)</span>
+              <span class="spec-item-value">Up to 20 hours</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Movie Playback (Spatial Audio)</span>
+              <span class="spec-item-value">Up to 20 hours</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Quick Charging</span>
+              <span class="spec-item-value">5 minutes of charge provides around 1.5 hours of listening</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">Charging Method</span>
+              <span class="spec-item-value">USB-C charging connector</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 5 -->
+        <div class="spec-category-row">
+          <div class="spec-cat-title">Weight & In the Box</div>
+          <div class="spec-cat-content">
+            <div class="spec-item">
+              <span class="spec-item-label">Weight</span>
+              <span class="spec-item-value">386.2 grams (13.6 ounces)</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-item-label">In the Box</span>
+              <span class="spec-item-value">AirPods Max, Smart Case, USB-C Charge Cable, Documentation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       INTERACTIVE PRE-ORDER CONFIGURATOR MODAL
+       ====================================================================== -->
+  <div id="preorder-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close-btn" class="modal-close-btn" title="Close" aria-label="Close Modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <span class="badge-tag" style="margin-bottom: 12px;">APPLE AIRPODS MAX RESERVATION</span>
+      <h3 id="modal-title" class="modal-title">Apple AirPods Max</h3>
+      <div class="modal-price">$549 USD <span style="font-size: 0.85rem; color: var(--text-tertiary); font-weight: normal;">(Free Delivery &amp; Optional Engraving)</span></div>
+
+      <form id="preorder-form">
+        <div class="modal-option-group">
+          <label class="modal-option-label" for="modal-color-select">Finish</label>
+          <select id="modal-color-select" style="width: 100%; padding: 12px 14px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; color: #FFFFFF; font-family: inherit;">
+            <option value="black">Midnight</option>
+            <option value="silver">Starlight</option>
+            <option value="navy">Blue</option>
+            <option value="purple">Purple</option>
+            <option value="orange">Orange</option>
+          </select>
+        </div>
+
+        <div class="modal-option-group">
+          <label class="modal-option-label" for="laser-engraving-input">Complimentary Laser Engraving (Optional)</label>
+          <input id="laser-engraving-input" type="text" maxlength="24" placeholder="Enter up to 24 characters..." style="width: 100%; padding: 12px 14px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; color: #FFFFFF; font-family: inherit;">
+        </div>
+
+        <div class="modal-option-group">
+          <label class="modal-option-label" for="email-reservation">Delivery Email Address</label>
+          <input id="email-reservation" type="email" required placeholder="name@example.com" style="width: 100%; padding: 12px 14px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; color: #FFFFFF; font-family: inherit;">
+        </div>
+
+        <button id="preorder-submit-btn" type="submit" class="modal-cta-submit">
+          COMPLETE PRE-ORDER RESERVATION
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       EDITORIAL LUXURY TECH FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-sony">APPLE</div>
+        <p class="footer-slogan">
+          AirPods Max. High-fidelity audio meets effortless Apple magic.
+        </p>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Product</div>
+        <ul class="footer-link-list">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#technology">Design</a></li>
+          <li><a href="#anc-lab">Noise Control</a></li>
+          <li><a href="#specs">Specs</a></li>
+          <li><a href="#colorways">Finishes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Technology</div>
+        <ul class="footer-link-list">
+          <li><a href="#anc-lab">Apple Computational Audio</a></li>
+          <li><a href="#technology">40mm Apple Dynamic Driver</a></li>
+          <li><a href="#technology">Adaptive EQ</a></li>
+          <li><a href="#technology">Personalized Spatial Audio</a></li>
+          <li><a href="#technology">Transparency Mode</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Support & Store</div>
+        <ul class="footer-link-list">
+          <li><a href="#preorder-modal" class="trigger-preorder-modal">Order AirPods Max</a></li>
+          <li><a href="#specs">AppleCare+ & Warranty</a></li>
+          <li><a href="#overview">Technical Documentation</a></li>
+          <li><a href="#anc-lab">Apple Store</a></li>
+          <li><a href="#specs">Environmental Report</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>
+        © 2026 Apple Inc. All rights reserved. “Apple”, “AirPods Max”, and “Apple H1” are trademarks of Apple Inc.
+      </div>
+      <div>
+        United States / English • Privacy Policy • Terms of Service • Legal Disclosures
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script type="module" src="/script.js"></script>
+</body>
+</html>
